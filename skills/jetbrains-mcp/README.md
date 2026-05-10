@@ -32,4 +32,4 @@ Works on macOS, Linux, and Windows. Compatible with Claude Code, Cursor, Codex, 
 ## Files
 
 - [`SKILL.md`](SKILL.md) — main skill (behavioral guidance + high-frequency tools)
-- [`tool-mapping.md`](tool-mapping.md) — full 19-tool reference (loaded only when the agent needs a less-common tool)
+- [`references/tool-mapping.md`](references/tool-mapping.md) — full 19-tool reference (loaded only when the agent needs a less-common tool)
